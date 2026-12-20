@@ -1,0 +1,18 @@
+CÓMO SUBIR LA TIENDA A GITHUB (gratis)
+
+1) Entrá a github.com y creá una cuenta (si no tenés).
+2) Tocá "New repository". Nombre, por ejemplo: tienda-termos. Dejalo en Public y creá el repositorio.
+3) Tocá "uploading an existing file" y arrastrá TODO el contenido de esta carpeta:
+   index.html, data.js y la carpeta img (con sus fotos). Después "Commit changes".
+4) Andá a Settings > Pages. En "Branch" elegí main y la carpeta /(root). Guardá.
+5) En unos minutos tu tienda queda en:  https://TU-USUARIO.github.io/tienda-termos/
+   Ese es el link que le mandás a tus clientes.
+
+CÓMO ACTUALIZAR PRECIOS (cuando cambie el dólar)
+- Pasame acá el dólar de hoy y te genero un data.js nuevo.
+- En tu repositorio tocá "Add file > Upload files", subí el data.js nuevo (mismo nombre) y "Commit changes".
+- En 1 o 2 minutos la tienda muestra los precios nuevos. Solo cambia ese archivo.
+
+IMPORTANTE
+- Esta carpeta NO incluye tus costos ni el dólar: los clientes solo ven los precios en pesos.
+- Para ver la tienda en tu compu antes de subirla, abrí index.html con el navegador.
